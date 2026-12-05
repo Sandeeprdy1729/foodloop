@@ -1,0 +1,28 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 500 500" width="500" height="500" role="img" aria-label="Fresh carrots">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#fdf6ee"/>
+      <stop offset="1" stop-color="#f6e6d3"/>
+    </linearGradient>
+    <linearGradient id="root" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#f79b3d"/>
+      <stop offset="0.55" stop-color="#e8731b"/>
+      <stop offset="1" stop-color="#b84e0c"/>
+    </linearGradient>
+    <linearGradient id="leaf" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#6fbb3c"/>
+      <stop offset="1" stop-color="#2f6d18"/>
+    </linearGradient>
+  </defs>
+  <rect width="500" height="500" fill="url(#bg)"/>
+  <ellipse cx="250" cy="440" rx="140" ry="18" fill="#000" opacity="0.08"/>
+  <g stroke="#2f6d18" stroke-width="2">
+    <path d="M190 150 C190 90 170 55 140 30 C180 45 205 90 210 150 Z" fill="url(#leaf)" transform="rotate(-10 190 120)"/>
+    <path d="M250 145 C250 80 250 40 250 20 C270 60 275 105 272 150 Z" fill="url(#leaf)"/>
+    <path d="M300 155 C315 100 340 70 380 52 C350 90 330 125 322 160 Z" fill="url(#leaf)"/>
+  </g>
+  <path d="M250 150 C300 150 335 200 322 280 C310 360 275 425 250 460 C225 425 190 360 178 280 C165 200 200 150 250 150 Z" fill="url(#root)" stroke="#9c3f08" stroke-width="3"/>
+  <g stroke="#c25a11" stroke-width="4" opacity="0.5" fill="none">
+    <path d="M210 230 h55"/><path d="M200 275 h52"/><path d="M212 320 h48"/><path d="M228 365 h40"/>
+  </g>
+</svg>

@@ -1,0 +1,46 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 500 500" width="500" height="500" role="img" aria-label="Fresh green chillies">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#f3f8ef"/>
+      <stop offset="1" stop-color="#e2efd9"/>
+    </linearGradient>
+    <linearGradient id="chilliA" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#7cc242"/>
+      <stop offset="0.5" stop-color="#4e9c2a"/>
+      <stop offset="1" stop-color="#2f6d18"/>
+    </linearGradient>
+    <linearGradient id="chilliB" x1="1" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#8fd455"/>
+      <stop offset="0.5" stop-color="#57a92f"/>
+      <stop offset="1" stop-color="#336f19"/>
+    </linearGradient>
+    <linearGradient id="chilliC" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#a0dd63"/>
+      <stop offset="1" stop-color="#3f8a22"/>
+    </linearGradient>
+  </defs>
+  <rect width="500" height="500" fill="url(#bg)"/>
+  <ellipse cx="250" cy="430" rx="150" ry="22" fill="#000" opacity="0.08"/>
+
+  <g stroke-linecap="round">
+    <!-- left chilli -->
+    <path d="M180 150 C150 200 120 300 150 380 C165 420 210 405 205 360 C195 280 215 200 220 150 Z" fill="url(#chilliA)"/>
+    <path d="M200 190 C185 250 175 320 190 365" stroke="#3f7d20" stroke-width="6" fill="none" opacity="0.5"/>
+
+    <!-- middle chilli (longest) -->
+    <path d="M250 130 C230 220 215 340 250 415 C275 460 320 430 305 375 C285 300 300 200 305 140 Z" fill="url(#chilliC)"/>
+    <path d="M268 200 C258 280 250 350 268 395" stroke="#4b9226" stroke-width="6" fill="none" opacity="0.45"/>
+
+    <!-- right chilli -->
+    <path d="M330 165 C320 230 320 320 355 385 C378 425 420 400 405 355 C385 290 380 210 385 160 Z" fill="url(#chilliB)"/>
+    <path d="M368 210 C365 275 370 335 390 372" stroke="#4b9226" stroke-width="6" fill="none" opacity="0.4"/>
+  </g>
+
+  <!-- stems -->
+  <g fill="#3f7d20">
+    <path d="M175 120 C170 140 190 148 205 152 C195 135 205 120 215 112 C200 112 185 116 175 120 Z"/>
+    <path d="M300 120 C298 140 285 150 270 155 C285 150 300 138 312 130 C312 122 306 118 300 120 Z"/>
+    <path d="M380 130 C372 148 360 158 342 162 C362 160 380 150 392 140 C392 132 386 128 380 130 Z"/>
+  </g>
+  <path d="M205 118 C230 100 260 100 280 108" stroke="#3f7d20" stroke-width="7" fill="none" stroke-linecap="round"/>
+</svg>

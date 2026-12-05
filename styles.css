@@ -1175,6 +1175,20 @@ main:focus {
     background: var(--surface-sunken);
 }
 
+.map-fallback {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    padding: var(--space-5);
+    text-align: center;
+}
+
+.map-fallback-message {
+    max-width: 32ch;
+    color: var(--muted);
+    font-size: var(--step-0);
+}
+
 .map-legend {
     display: flex;
     flex-wrap: wrap;

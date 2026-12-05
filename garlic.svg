@@ -1,0 +1,31 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 500 500" width="500" height="500" role="img" aria-label="Fresh garlic bulbs">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#fbfaf4"/>
+      <stop offset="1" stop-color="#efeadd"/>
+    </linearGradient>
+    <linearGradient id="bulb" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#ffffff"/>
+      <stop offset="0.5" stop-color="#f1ece0"/>
+      <stop offset="1" stop-color="#d8cfba"/>
+    </linearGradient>
+    <linearGradient id="bulb2" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#fbf8f1"/>
+      <stop offset="1" stop-color="#cbc0a8"/>
+    </linearGradient>
+  </defs>
+  <rect width="500" height="500" fill="url(#bg)"/>
+  <ellipse cx="250" cy="430" rx="150" ry="20" fill="#000" opacity="0.08"/>
+  <g stroke="#b7a98c" stroke-width="2">
+    <path d="M250 210 C210 195 175 205 160 245 C140 300 150 360 185 390 C205 407 225 405 235 380 C242 340 248 275 250 210 Z" fill="url(#bulb2)"/>
+    <path d="M250 200 C290 185 330 200 342 245 C358 305 345 360 312 390 C293 407 272 403 264 380 C256 340 252 270 250 200 Z" fill="url(#bulb)"/>
+    <path d="M250 190 C230 200 222 260 224 330 C226 375 238 405 250 415 C262 405 274 375 276 330 C278 260 270 200 250 190 Z" fill="url(#bulb)"/>
+    <g opacity="0.5" fill="none">
+      <path d="M210 240 C200 300 205 350 218 380"/>
+      <path d="M290 240 C300 300 295 350 282 380"/>
+      <path d="M250 215 C248 280 250 350 250 400"/>
+    </g>
+  </g>
+  <path d="M250 130 C248 160 245 180 250 195 C255 178 258 158 256 130 C268 145 274 162 270 180 C266 150 260 138 250 130 Z" fill="#c9bd9f"/>
+  <path d="M250 60 C242 95 240 120 250 132 C260 118 262 95 256 62 C268 80 276 100 272 120 C268 95 260 78 250 60 Z" fill="#9c8f70"/>
+</svg>

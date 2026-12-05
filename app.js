@@ -930,6 +930,9 @@
                 markers[key].on("click", function () { select(Number(key), false); });
             });
             window.setTimeout(function () { map.invalidateSize(); }, 150);
+        } else if (mapElement) {
+            mapElement.classList.add("map-fallback");
+            mapElement.innerHTML = '<p class="map-fallback-message">The map needs an internet connection to load. Recipients are still listed on the right.</p>';
         }
 
         function isVisible(recipient) {

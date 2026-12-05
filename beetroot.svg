@@ -1,0 +1,27 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 500 500" width="500" height="500" role="img" aria-label="Fresh beetroot">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#faf2f6"/>
+      <stop offset="1" stop-color="#f0dfe9"/>
+    </linearGradient>
+    <linearGradient id="root" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#a83273"/>
+      <stop offset="0.5" stop-color="#7d1f56"/>
+      <stop offset="1" stop-color="#4c0f34"/>
+    </linearGradient>
+    <linearGradient id="leaf" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#69b53a"/>
+      <stop offset="1" stop-color="#2f6d18"/>
+    </linearGradient>
+  </defs>
+  <rect width="500" height="500" fill="url(#bg)"/>
+  <ellipse cx="250" cy="440" rx="120" ry="18" fill="#000" opacity="0.08"/>
+  <g fill="url(#leaf)" stroke="#2f6d18" stroke-width="3">
+    <path d="M250 250 C210 190 170 150 120 140 C160 175 185 220 220 255 Z"/>
+    <path d="M250 245 C250 180 250 140 260 95 C280 140 290 195 285 250 Z"/>
+    <path d="M255 250 C295 195 335 165 385 160 C345 195 320 230 292 262 Z"/>
+  </g>
+  <path d="M250 230 C300 235 335 280 335 340 C335 410 290 445 250 445 C210 445 165 410 165 340 C165 280 200 235 250 230 Z" fill="url(#root)" stroke="#3d0b29" stroke-width="3"/>
+  <path d="M230 300 C225 340 232 385 250 415" stroke="#c76aa4" stroke-width="6" fill="none" opacity="0.5"/>
+  <path d="M250 445 C248 470 252 490 250 500" stroke="#6b2a4a" stroke-width="8" fill="none" stroke-linecap="round"/>
+</svg>
