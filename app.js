@@ -1215,7 +1215,7 @@
                 '</nav>' +
                 '<div class="footer-grid">' +
                     '<section class="footer-about">' +
-                        '<a class="logo" href="index.html"><img src="foodloop-logo.svg" alt="FoodLoop" width="150" height="36"></a>' +
+                        '<a class="logo" href="index.html"><img src="assets/foodloop-logo.svg" alt="FoodLoop" width="150" height="36"></a>' +
                         '<p>Turning surplus food into value for people and the planet.</p>' +
                     '</section>' +
                     '<nav class="footer-links" aria-label="More information">' +
