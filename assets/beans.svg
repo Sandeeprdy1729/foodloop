@@ -1,0 +1,29 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 500 500" width="500" height="500" role="img" aria-label="Fresh green beans">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#f4f9ee"/>
+      <stop offset="1" stop-color="#e3efd8"/>
+    </linearGradient>
+    <linearGradient id="pod" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#8fd455"/>
+      <stop offset="0.5" stop-color="#56a92f"/>
+      <stop offset="1" stop-color="#356f19"/>
+    </linearGradient>
+  </defs>
+  <rect width="500" height="500" fill="url(#bg)"/>
+  <ellipse cx="250" cy="440" rx="150" ry="20" fill="#000" opacity="0.08"/>
+  <g fill="url(#pod)" stroke="#2f6d18" stroke-width="3">
+    <g transform="rotate(-18 250 250)">
+      <path d="M130 180 C150 160 260 160 330 230 C360 260 360 320 340 360 C320 400 270 400 250 360 C225 310 170 260 130 220 Z"/>
+    </g>
+    <g transform="rotate(12 250 250)">
+      <path d="M150 210 C175 190 280 195 345 260 C372 290 372 345 350 380 C330 415 285 415 265 378 C242 330 190 285 150 250 Z"/>
+    </g>
+    <g transform="rotate(40 250 250)">
+      <path d="M170 160 C195 150 290 175 340 245 C362 278 358 330 335 360 C312 390 270 385 253 350 C228 300 195 245 168 205 Z"/>
+    </g>
+  </g>
+  <g fill="#2f6d18" opacity="0.5">
+    <circle cx="250" cy="230" r="7"/><circle cx="285" cy="275" r="7"/><circle cx="305" cy="330" r="7"/>
+  </g>
+</svg>
